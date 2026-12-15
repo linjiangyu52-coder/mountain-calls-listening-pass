@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — walk quiet, the pass is listening</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b1015; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { width: min(100vw, calc(100vh * 1.6)); height: auto; display: block; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="When the Mountain Calls: a seeded nine-region ASCII roguelike where every step makes a sound the mountain hears. Arrow keys or WASD move, C toggles creep, T throws a pebble, F slings a stone, period waits for wind."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
